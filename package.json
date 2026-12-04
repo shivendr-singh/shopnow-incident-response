@@ -1,0 +1,8 @@
+{
+  "name": "shopnow-incident-routing",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build_workflow.js",
+    "test": "node --test tests/"
+  }
+}

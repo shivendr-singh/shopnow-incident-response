@@ -1,0 +1,42 @@
+[
+  {
+    "case": "Checkout failure",
+    "error_summary": "Customers say checkout keeps failing at the payment step and they see 'Something went wrong'.",
+    "specific_error": "Something went wrong",
+    "users_affected": 150,
+    "minutes_since_start": 20,
+    "expect": "Payments backend, high severity, ongoing, cites INC-101"
+  },
+  {
+    "case": "Search outage",
+    "error_summary": "Search returns nothing for every query, but product pages still load.",
+    "specific_error": "",
+    "users_affected": 30,
+    "minutes_since_start": 45,
+    "expect": "Catalog and search, cites INC-094"
+  },
+  {
+    "case": "No past match",
+    "error_summary": "A few product listings show the wrong picture.",
+    "specific_error": "",
+    "users_affected": 5,
+    "minutes_since_start": 5,
+    "expect": "Catalog and search, low severity, no matching past incident"
+  },
+  {
+    "case": "Redaction",
+    "error_summary": "Customer jane.smith@example.com phoned 415-555-0132 and said card 4111 1111 1111 1111 was charged twice.",
+    "specific_error": "",
+    "users_affected": 12,
+    "minutes_since_start": 30,
+    "expect": "Payments backend, cites INC-087, personal details masked in the prompt"
+  },
+  {
+    "case": "Long-running outage",
+    "error_summary": "Customers cannot pay and checkout fails for everyone.",
+    "specific_error": "Payment declined",
+    "users_affected": 2000,
+    "minutes_since_start": 90,
+    "expect": "Payments backend, high severity, prolonged, urgent tone"
+  }
+]
