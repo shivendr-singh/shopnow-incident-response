@@ -1,4 +1,4 @@
-# Task 2: Smart Incident Response Agent (n8n)
+# Smart Incident Response Agent (n8n)
 
 An n8n workflow that tells a front desk agent which team should handle a production incident and what to do first. All data is fictional.
 
